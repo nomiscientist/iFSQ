@@ -5,6 +5,7 @@
 # LightningDiT: https://github.com/hustvl/LightningDiT
 # --------------------------------------------------------
 
+import utils.session
 import os
 import numpy as np
 from glob import glob
